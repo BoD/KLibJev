@@ -4,7 +4,6 @@ import org.jetbrains.kotlinx.library.api.watchdog.WatchdogSeverity
 plugins {
   alias(libs.plugins.kotlin.multiplatform)
   alias(libs.plugins.kotlin.serialization)
-  alias(libs.plugins.poko)
   alias(libs.plugins.kotlin.apiWatchdog)
 }
 
