@@ -1,5 +1,5 @@
 import com.gradleup.librarian.gradle.Librarian
-import org.jetbrains.kotlinx.library.api.watchdog.WatchdogSeverity
+import kotlinx.library.watchdog.WatchdogSeverity
 
 plugins {
   alias(libs.plugins.kotlin.multiplatform)

@@ -25,9 +25,9 @@
 
 package org.jraf.klibjev.client
 
-import org.jetbrains.kotlinx.library.api.watchdog.ExemptionReason
-import org.jetbrains.kotlinx.library.api.watchdog.IntentionallyInconsistentParameterOrder
-import org.jetbrains.kotlinx.library.api.watchdog.IntentionallyOpen
+import kotlinx.library.watchdog.ExemptionReason
+import kotlinx.library.watchdog.IntentionallyInconsistentParameterOrder
+import kotlinx.library.watchdog.IntentionallyOpen
 import org.jraf.klibjev.InternalKLibJevApi
 import org.jraf.klibjev.client.JevClient.Configuration
 import org.jraf.klibjev.client.JevClient.Configuration.Http
