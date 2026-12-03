@@ -1,0 +1,176 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jraf.klibjev",
+    "module": "klibjev",
+    "version": "1.1.2-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "klibjev-metadata-1.1.2-SNAPSHOT.jar",
+          "url": "klibjev-1.1.2-SNAPSHOT.jar",
+          "size": 18144,
+          "sha512": "eb18a7c7fb7ed9c7565fa98435d51899cdfb4adba6b988f51b2739427b9f38cbbc806a16d3e875ac6f7a8cf4c9e5e7f6777ae9f5daf061df4468fadd4c48e094",
+          "sha256": "f9e5e2a1dbd57d04ecf136c092e26d1b56cba14f5db3ba71068447682ed63cee",
+          "sha1": "73f4541d84c9ef49ca38fbeea5c0b5ed759bc99b",
+          "md5": "511de8f8985dec4db03a5b361340ecb2"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "klibjev-kotlin-1.1.2-SNAPSHOT-sources.jar",
+          "url": "klibjev-1.1.2-SNAPSHOT-sources.jar",
+          "size": 20711,
+          "sha512": "eff83139b6a628de20b6b4f6099d3b599c5705520d3288a1d2a8a189fa326c7700c449f78b95ee4a4973a354c4c55d8c681dfccebcfd53ec664aefaf333c5355",
+          "sha256": "a09afb124fe8300d70e292b2af3f7c6949652d09f405be930ed0b2ea85777f84",
+          "sha1": "2dd3237d0e96ffb1f92e9e3e90828b23405589c6",
+          "md5": "a600706a58e199d25a49756c9130685a"
+        }
+      ]
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../klibjev-jvm/1.1.2-SNAPSHOT/klibjev-jvm-1.1.2-SNAPSHOT.module",
+        "group": "org.jraf.klibjev",
+        "module": "klibjev-jvm",
+        "version": "1.1.2-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../klibjev-jvm/1.1.2-SNAPSHOT/klibjev-jvm-1.1.2-SNAPSHOT.module",
+        "group": "org.jraf.klibjev",
+        "module": "klibjev-jvm",
+        "version": "1.1.2-SNAPSHOT"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../klibjev-jvm/1.1.2-SNAPSHOT/klibjev-jvm-1.1.2-SNAPSHOT.module",
+        "group": "org.jraf.klibjev",
+        "module": "klibjev-jvm",
+        "version": "1.1.2-SNAPSHOT"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../klibjev-macosarm64/1.1.2-SNAPSHOT/klibjev-macosarm64-1.1.2-SNAPSHOT.module",
+        "group": "org.jraf.klibjev",
+        "module": "klibjev-macosarm64",
+        "version": "1.1.2-SNAPSHOT"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../klibjev-macosarm64/1.1.2-SNAPSHOT/klibjev-macosarm64-1.1.2-SNAPSHOT.module",
+        "group": "org.jraf.klibjev",
+        "module": "klibjev-macosarm64",
+        "version": "1.1.2-SNAPSHOT"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../klibjev-macosarm64/1.1.2-SNAPSHOT/klibjev-macosarm64-1.1.2-SNAPSHOT.module",
+        "group": "org.jraf.klibjev",
+        "module": "klibjev-macosarm64",
+        "version": "1.1.2-SNAPSHOT"
+      }
+    }
+  ]
+}

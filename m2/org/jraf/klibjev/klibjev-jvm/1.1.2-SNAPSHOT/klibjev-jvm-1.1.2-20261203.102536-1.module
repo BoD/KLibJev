@@ -1,0 +1,172 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../klibjev/1.1.2-SNAPSHOT/klibjev-1.1.2-SNAPSHOT.module",
+    "group": "org.jraf.klibjev",
+    "module": "klibjev",
+    "version": "1.1.2-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "klibjev-jvm-1.1.2-SNAPSHOT.jar",
+          "url": "klibjev-jvm-1.1.2-SNAPSHOT.jar",
+          "size": 203982,
+          "sha512": "ff0e3fc8ae26213ce786fc0b6423c85f67cd70e4c6079e2d877f1c3fc4162ea0b00f245455bdea0622f966155473f1678ccceb1cf853a7e8dccb6871cb804ee8",
+          "sha256": "50c03a701916ef9e68be2f104ea71a12e6d01c74f378cf6d6c84d29a88fb8c0e",
+          "sha1": "6e29bd445257b5d2c390663b82074f1fc09bd205",
+          "md5": "aab0e42d5904ea73e2b1cb0a20c5a602"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.9.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-okhttp",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "library-api-watchdog-plugin-annotations",
+          "version": {
+            "requires": "0.3.1"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-content-negotiation",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-auth",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-logging",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-serialization-kotlinx-json",
+          "version": {
+            "requires": "3.6.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.13.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "klibjev-jvm-1.1.2-SNAPSHOT.jar",
+          "url": "klibjev-jvm-1.1.2-SNAPSHOT.jar",
+          "size": 203982,
+          "sha512": "ff0e3fc8ae26213ce786fc0b6423c85f67cd70e4c6079e2d877f1c3fc4162ea0b00f245455bdea0622f966155473f1678ccceb1cf853a7e8dccb6871cb804ee8",
+          "sha256": "50c03a701916ef9e68be2f104ea71a12e6d01c74f378cf6d6c84d29a88fb8c0e",
+          "sha1": "6e29bd445257b5d2c390663b82074f1fc09bd205",
+          "md5": "aab0e42d5904ea73e2b1cb0a20c5a602"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "klibjev-jvm-1.1.2-SNAPSHOT-sources.jar",
+          "url": "klibjev-jvm-1.1.2-SNAPSHOT-sources.jar",
+          "size": 22643,
+          "sha512": "e7aedbac9fcf08dd1c4e23d1c272f7480913bd94ac1ef888366477476a85623212c4cd45d2bca791bf4c4d0b01a37030e189d751d3c162d07a5b4640ac1e0e79",
+          "sha256": "19a07cb09bac500226c5e7f08755a2dc2bc1e6cc345fbe197f0e4e39eff6e649",
+          "sha1": "0c00f1a8af82bd9f33cf7928ede85c57636f1128",
+          "md5": "0919592f1d0cc91a3de779de88b89d2b"
+        }
+      ]
+    }
+  ]
+}
